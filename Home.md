@@ -1,8 +1,10 @@
 # Taller Diagramas de Clases
-## Contexto
-Aqui va el contexto
 
-##Integrantes
+Contexto
+Se realizaran dos diagramas, uno de una tienda online y otro de un robot.
+
+
+Integrantes
 | Codigos | Nombres |
 | ------- | ------- |
 | 2220241038 | Mateo Garcia Peñuela | 
